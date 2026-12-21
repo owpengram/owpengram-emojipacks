@@ -1,0 +1,1255 @@
+{
+  "format": 1,
+  "pack_id": "owpengram-classic-emoji",
+  "kind": "emoji",
+  "name": "Classic Emoji",
+  "version": 1,
+  "author": "OwpenGram",
+  "description": "68 animated custom emoji (faces, hands, hearts, party), free for everyone.",
+  "license": "MIT",
+  "license_note": "Made from Microsoft Fluent Emoji (MIT License, Copyright (c) Microsoft Corporation). Not affiliated with or endorsed by Microsoft.",
+  "homepage": "https://github.com/owpengram/owpengram-emojipacks",
+  "sets": [
+    {
+      "id": 1473048761979366659,
+      "access_hash": -8790008606734299860,
+      "short_name": "BasicEmoji",
+      "title": "Classic Emoji",
+      "type": "emoji",
+      "format": "video",
+      "official": true,
+      "free": true,
+      "text_color": false,
+      "featured": true,
+      "featured_order": 100,
+      "installed_by_default": false,
+      "thumb_document_id": 1757690367350893482,
+      "items": [
+        {
+          "document_id": 1757690367350893482,
+          "access_hash": -552836822454118557,
+          "name": "Grinning face with big eyes",
+          "file": "BasicEmoji/grinning-face-with-big-eyes.webm",
+          "sha256": "34e36a9e1fc39aee2392cd3937af695b21fc18b28891ca022c086db4f444548f",
+          "size": 49348,
+          "mime": "video/webm",
+          "width": 100,
+          "height": 100,
+          "duration": 2.917,
+          "emoji": [
+            "😃"
+          ],
+          "thumb": "BasicEmoji/grinning-face-with-big-eyes.thumb.webp",
+          "thumb_sha256": "4d3624bfb3982a40ef257ab1df78414a798340fe5531e544afa128a9d017130a",
+          "date": "2026-12-20T00:00:00Z"
+        },
+        {
+          "document_id": 2249933930895768203,
+          "access_hash": 1483905468757288451,
+          "name": "Beaming face with smiling eyes",
+          "file": "BasicEmoji/beaming-face-with-smiling-eyes.webm",
+          "sha256": "d37e64bdaf645d7a1b71c2b8cd09acb117f6e38e936b839c283f29f4547118d1",
+          "size": 38291,
+          "mime": "video/webm",
+          "width": 100,
+          "height": 100,
+          "duration": 2.917,
+          "emoji": [
+            "😁"
+          ],
+          "thumb": "BasicEmoji/beaming-face-with-smiling-eyes.thumb.webp",
+          "thumb_sha256": "6cb0dfce8e94465e9de0d86829dc005616399682a815f07f13777a10ca0a8651",
+          "date": "2026-12-20T00:00:00Z"
+        },
+        {
+          "document_id": 4460846023642403966,
+          "access_hash": 394738387433467084,
+          "name": "Face with tears of joy",
+          "file": "BasicEmoji/face-with-tears-of-joy.webm",
+          "sha256": "c061e5ecc8c1198475ce1f02661d3fa8257bfdef0a4ed2714a896e83d0820de0",
+          "size": 29884,
+          "mime": "video/webm",
+          "width": 100,
+          "height": 100,
+          "duration": 2.0,
+          "emoji": [
+            "😂"
+          ],
+          "thumb": "BasicEmoji/face-with-tears-of-joy.thumb.webp",
+          "thumb_sha256": "91ef90671bc93f45b8149bd2539d4574ba134931fe22d4e87be26abe65ee4b94",
+          "date": "2026-12-20T00:00:00Z"
+        },
+        {
+          "document_id": 1990578144923176001,
+          "access_hash": -59320338968755427,
+          "name": "Rolling on the floor laughing",
+          "file": "BasicEmoji/rolling-on-the-floor-laughing.webm",
+          "sha256": "bac5bc3506f9c2542e528a785c342e221a9faafecf35e10fa9138eda73368d9b",
+          "size": 58570,
+          "mime": "video/webm",
+          "width": 100,
+          "height": 100,
+          "duration": 2.917,
+          "emoji": [
+            "🤣"
+          ],
+          "thumb": "BasicEmoji/rolling-on-the-floor-laughing.thumb.webp",
+          "thumb_sha256": "72692b7329114d3a018dbedb8107c269380a984911830da2994a8a258dd078d9",
+          "date": "2026-12-20T00:00:00Z"
+        },
+        {
+          "document_id": 1670741838338867616,
+          "access_hash": -8293498350003852664,
+          "name": "Slightly smiling face",
+          "file": "BasicEmoji/slightly-smiling-face.webm",
+          "sha256": "6566e5804792fbdb246445402183a353e19e68822797e41810373b982443f07d",
+          "size": 27222,
+          "mime": "video/webm",
+          "width": 100,
+          "height": 100,
+          "duration": 2.917,
+          "emoji": [
+            "🙂"
+          ],
+          "thumb": "BasicEmoji/slightly-smiling-face.thumb.webp",
+          "thumb_sha256": "cfde462b409ebb474fb1f4f20dbb5f38f32daa3f31c7a5083a56b990cb75630c",
+          "date": "2026-12-20T00:00:00Z"
+        },
+        {
+          "document_id": 1184121802893990983,
+          "access_hash": -8619299891300243204,
+          "name": "Winking face",
+          "file": "BasicEmoji/winking-face.webm",
+          "sha256": "8dca31cf50ceb138dcb27cca0988fafebea5e46e0a22e740ab2eabd1a686e07a",
+          "size": 31435,
+          "mime": "video/webm",
+          "width": 100,
+          "height": 100,
+          "duration": 2.292,
+          "emoji": [
+            "😉"
+          ],
+          "thumb": "BasicEmoji/winking-face.thumb.webp",
+          "thumb_sha256": "26f34905469e6b93543d09a0f4d92d690d2e100996b38348699035abc727e9de",
+          "date": "2026-12-20T00:00:00Z"
+        },
+        {
+          "document_id": 1867431569444332138,
+          "access_hash": 1308374137377474743,
+          "name": "Smiling face with halo",
+          "file": "BasicEmoji/smiling-face-with-halo.webm",
+          "sha256": "815f6b6e4ad7fee959931ac2b8990881d438aed4737a82f9d6a5d06bdd595d1f",
+          "size": 47761,
+          "mime": "video/webm",
+          "width": 100,
+          "height": 100,
+          "duration": 2.917,
+          "emoji": [
+            "😇"
+          ],
+          "thumb": "BasicEmoji/smiling-face-with-halo.thumb.webp",
+          "thumb_sha256": "64e716986527ae7a03ca5d10e40a6f1f6a0f924ac2d16ddb2dd198e8d519a520",
+          "date": "2026-12-20T00:00:00Z"
+        },
+        {
+          "document_id": 3524584686251901846,
+          "access_hash": 8876552314324993150,
+          "name": "Smiling face with heart-eyes",
+          "file": "BasicEmoji/smiling-face-with-heart-eyes.webm",
+          "sha256": "df6a35f5fe974e576c885ef5f383626d7ac95da8bc0e4cd9d98e7bcf67a8f18c",
+          "size": 37539,
+          "mime": "video/webm",
+          "width": 100,
+          "height": 100,
+          "duration": 2.917,
+          "emoji": [
+            "😍"
+          ],
+          "thumb": "BasicEmoji/smiling-face-with-heart-eyes.thumb.webp",
+          "thumb_sha256": "955a3a677e5f60785e1ba31026245753ba5606eb8dd15b82740ef3f3f37455be",
+          "date": "2026-12-20T00:00:00Z"
+        },
+        {
+          "document_id": 2202247443864313489,
+          "access_hash": -8238160296001055468,
+          "name": "Smiling face with hearts",
+          "file": "BasicEmoji/smiling-face-with-hearts.webm",
+          "sha256": "4b351378aa15a6a4372a4b2c6f0d5cfbe278356f2ed4a65bf5c2e7ffab303b0a",
+          "size": 59806,
+          "mime": "video/webm",
+          "width": 100,
+          "height": 100,
+          "duration": 2.917,
+          "emoji": [
+            "🥰"
+          ],
+          "thumb": "BasicEmoji/smiling-face-with-hearts.thumb.webp",
+          "thumb_sha256": "fc8d195f7b90ae1c53297b105d1a634410ae7072c5795c7792d3fc581e77fefd",
+          "date": "2026-12-20T00:00:00Z"
+        },
+        {
+          "document_id": 4596929808667438461,
+          "access_hash": -7997958268981889894,
+          "name": "Face blowing a kiss",
+          "file": "BasicEmoji/face-blowing-a-kiss.webm",
+          "sha256": "a5a357ff40ecbfd08b149e72f6c015e9b17c57d2c80546a143ecc42543a2c778",
+          "size": 53229,
+          "mime": "video/webm",
+          "width": 100,
+          "height": 100,
+          "duration": 2.917,
+          "emoji": [
+            "😘"
+          ],
+          "thumb": "BasicEmoji/face-blowing-a-kiss.thumb.webp",
+          "thumb_sha256": "9dc737524c0ba63639be86eb0143e365aaa3cec7d1ccf44b09060fb508f1e8c1",
+          "date": "2026-12-20T00:00:00Z"
+        },
+        {
+          "document_id": 2023138431779470334,
+          "access_hash": -3419652882659798496,
+          "name": "Star-struck",
+          "file": "BasicEmoji/star-struck.webm",
+          "sha256": "94a7224565081bf70d23e0d058f903e34decae8ad1757813ab311c31b763e3cd",
+          "size": 41377,
+          "mime": "video/webm",
+          "width": 100,
+          "height": 100,
+          "duration": 2.917,
+          "emoji": [
+            "🤩"
+          ],
+          "thumb": "BasicEmoji/star-struck.thumb.webp",
+          "thumb_sha256": "a3f91320852840193c943063ae26415d9633cbf8ad36b9a1553268c73724648a",
+          "date": "2026-12-20T00:00:00Z"
+        },
+        {
+          "document_id": 4160445181349348426,
+          "access_hash": 5242564786555273509,
+          "name": "Smiling face with sunglasses",
+          "file": "BasicEmoji/smiling-face-with-sunglasses.webm",
+          "sha256": "56bb1d6a7dd45c4dc859f41dad7511aa7fad029b5dde2d579a256b1e14a82d49",
+          "size": 35366,
+          "mime": "video/webm",
+          "width": 100,
+          "height": 100,
+          "duration": 2.917,
+          "emoji": [
+            "😎"
+          ],
+          "thumb": "BasicEmoji/smiling-face-with-sunglasses.thumb.webp",
+          "thumb_sha256": "c4a8a0ed4b2a32a9d215b94a4c49b0728522affc51967d06f7237b778a689931",
+          "date": "2026-12-20T00:00:00Z"
+        },
+        {
+          "document_id": 2091653788384980889,
+          "access_hash": 3835001962429610322,
+          "name": "Partying face",
+          "file": "BasicEmoji/partying-face.webm",
+          "sha256": "59bdd4349398c5079ba5a8a70ba58432c33d0c37d38bf37666cf04b25cf9b89d",
+          "size": 62285,
+          "mime": "video/webm",
+          "width": 100,
+          "height": 100,
+          "duration": 2.917,
+          "emoji": [
+            "🥳"
+          ],
+          "thumb": "BasicEmoji/partying-face.thumb.webp",
+          "thumb_sha256": "7e6d3ba921555f89c9ea1b094e46a64d6efe0bf539f39b1c31f61b9c1bc95cbe",
+          "date": "2026-12-20T00:00:00Z"
+        },
+        {
+          "document_id": 3857054205502183102,
+          "access_hash": 4008986721377467847,
+          "name": "Thinking face",
+          "file": "BasicEmoji/thinking-face.webm",
+          "sha256": "d7e00c2fd827468f9a3c0600db6aef1d3f761a75e48d357e625d56c822ef659f",
+          "size": 40817,
+          "mime": "video/webm",
+          "width": 100,
+          "height": 100,
+          "duration": 2.917,
+          "emoji": [
+            "🤔"
+          ],
+          "thumb": "BasicEmoji/thinking-face.thumb.webp",
+          "thumb_sha256": "89462ade3aeb97208f315565b118785c779fc45990bba5ddcc4b15750d55b08f",
+          "date": "2026-12-20T00:00:00Z"
+        },
+        {
+          "document_id": 3898775021923996048,
+          "access_hash": -4587418006468964520,
+          "name": "Face with monocle",
+          "file": "BasicEmoji/face-with-monocle.webm",
+          "sha256": "bcb3c645f8082c46124cfcb513c21bf1c18f0ca3f27c4345d67b9f706aea811e",
+          "size": 38784,
+          "mime": "video/webm",
+          "width": 100,
+          "height": 100,
+          "duration": 2.708,
+          "emoji": [
+            "🧐"
+          ],
+          "thumb": "BasicEmoji/face-with-monocle.thumb.webp",
+          "thumb_sha256": "43eab110887e46a3782e215a3e3b1a1a60ad3798e025b5f79326d2627d916a20",
+          "date": "2026-12-20T00:00:00Z"
+        },
+        {
+          "document_id": 2042125275889613184,
+          "access_hash": 7118346011674611420,
+          "name": "Neutral face",
+          "file": "BasicEmoji/neutral-face.webm",
+          "sha256": "6bdebdee67c9cf77f44379281648d4cdd3ac9bb56150a7597b205a647cd3684f",
+          "size": 6604,
+          "mime": "video/webm",
+          "width": 100,
+          "height": 100,
+          "duration": 1.542,
+          "emoji": [
+            "😐"
+          ],
+          "thumb": "BasicEmoji/neutral-face.thumb.webp",
+          "thumb_sha256": "58c07e56721fb40c4955a8d3932d78d6b9abcd49e15e55d43039433b3b354d2c",
+          "date": "2026-12-20T00:00:00Z"
+        },
+        {
+          "document_id": 3491964754352965652,
+          "access_hash": 2570070020062355343,
+          "name": "Face with rolling eyes",
+          "file": "BasicEmoji/face-with-rolling-eyes.webm",
+          "sha256": "b36531186f46e9943dddb2075477ff313f6df7647a5dcf4ddc5b6d99c80cc22a",
+          "size": 34395,
+          "mime": "video/webm",
+          "width": 100,
+          "height": 100,
+          "duration": 2.375,
+          "emoji": [
+            "🙄"
+          ],
+          "thumb": "BasicEmoji/face-with-rolling-eyes.thumb.webp",
+          "thumb_sha256": "ca4d120f436c98eeb8625bdc63fae91c06b566fe82f46a16dd5bb00f9b918e21",
+          "date": "2026-12-20T00:00:00Z"
+        },
+        {
+          "document_id": 4297678788572009252,
+          "access_hash": -3181664758897621466,
+          "name": "Smirking face",
+          "file": "BasicEmoji/smirking-face.webm",
+          "sha256": "454ff31cc55f29cee70a79bb0dbdbdfae8aee2dc45237cffd7df8cd8a9907180",
+          "size": 34186,
+          "mime": "video/webm",
+          "width": 100,
+          "height": 100,
+          "duration": 2.917,
+          "emoji": [
+            "😏"
+          ],
+          "thumb": "BasicEmoji/smirking-face.thumb.webp",
+          "thumb_sha256": "e7fb01f33fe03793c2e4e9a318d8889674356bf50eec5d2630b48fc0437d48bd",
+          "date": "2026-12-20T00:00:00Z"
+        },
+        {
+          "document_id": 4039548394614140769,
+          "access_hash": -4044718613605225156,
+          "name": "Grimacing face",
+          "file": "BasicEmoji/grimacing-face.webm",
+          "sha256": "1ecd6fd609872c6ce095afe69084ddca5caa6ae83229a13d0d819c956e4bdc6c",
+          "size": 41227,
+          "mime": "video/webm",
+          "width": 100,
+          "height": 100,
+          "duration": 2.917,
+          "emoji": [
+            "😬"
+          ],
+          "thumb": "BasicEmoji/grimacing-face.thumb.webp",
+          "thumb_sha256": "e280374b7cff141529d88308f58012be4172ad08e6a4dadc83665f5fc455d5ba",
+          "date": "2026-12-20T00:00:00Z"
+        },
+        {
+          "document_id": 2159708098303641081,
+          "access_hash": 990267456176852094,
+          "name": "Pleading face",
+          "file": "BasicEmoji/pleading-face.webm",
+          "sha256": "a9164d013fc686f8a3976b97da3de8b32266852a798a5d3323d5d1963f75fa76",
+          "size": 31901,
+          "mime": "video/webm",
+          "width": 100,
+          "height": 100,
+          "duration": 2.917,
+          "emoji": [
+            "🥺"
+          ],
+          "thumb": "BasicEmoji/pleading-face.thumb.webp",
+          "thumb_sha256": "2f50c1438c78c4d3f16b07245f32ed5354ccf9aab08cb2aa0af6c2db9d8e61da",
+          "date": "2026-12-20T00:00:00Z"
+        },
+        {
+          "document_id": 3684867908982220267,
+          "access_hash": -8618836032315393662,
+          "name": "Crying face",
+          "file": "BasicEmoji/crying-face.webm",
+          "sha256": "0ed3fc08948febc9e7873e75c881e1a103bb84fa9316a58683d25f98279b37b7",
+          "size": 36935,
+          "mime": "video/webm",
+          "width": 100,
+          "height": 100,
+          "duration": 2.917,
+          "emoji": [
+            "😢"
+          ],
+          "thumb": "BasicEmoji/crying-face.thumb.webp",
+          "thumb_sha256": "5b215868d7eeeee2a2753c6ae8362623aef1b96cebff80245973f357a5c9cf19",
+          "date": "2026-12-20T00:00:00Z"
+        },
+        {
+          "document_id": 1964589172318959150,
+          "access_hash": 4393632173631890294,
+          "name": "Loudly crying face",
+          "file": "BasicEmoji/loudly-crying-face.webm",
+          "sha256": "9c755c2b8e4a8865cdc4797eb40956958bf3da769073772dc13b8ec73389cddc",
+          "size": 41682,
+          "mime": "video/webm",
+          "width": 100,
+          "height": 100,
+          "duration": 2.917,
+          "emoji": [
+            "😭"
+          ],
+          "thumb": "BasicEmoji/loudly-crying-face.thumb.webp",
+          "thumb_sha256": "1e5354c5a830926677d923b007859bb3fac8eede1f450298bbaa554ea1b87f14",
+          "date": "2026-12-20T00:00:00Z"
+        },
+        {
+          "document_id": 4569331293176906954,
+          "access_hash": -3607550604741270806,
+          "name": "Pouting face",
+          "file": "BasicEmoji/pouting-face.webm",
+          "sha256": "4b118fb1c27ec22a852eb0568bcd5a63b7ffbc8f8bc9465bc2ae5708d627c67b",
+          "size": 42476,
+          "mime": "video/webm",
+          "width": 100,
+          "height": 100,
+          "duration": 2.917,
+          "emoji": [
+            "😡"
+          ],
+          "thumb": "BasicEmoji/pouting-face.thumb.webp",
+          "thumb_sha256": "d0dd7308161ab4e603f865aeb53528852278577b2d201271672a223a6b524c64",
+          "date": "2026-12-20T00:00:00Z"
+        },
+        {
+          "document_id": 3718601352019362652,
+          "access_hash": 1395570932755742377,
+          "name": "Face with symbols on mouth",
+          "file": "BasicEmoji/face-with-symbols-on-mouth.webm",
+          "sha256": "d667ce042447c1fc2b2403f7bbce40760848b8d262d8930ff092cf46461b19a8",
+          "size": 46738,
+          "mime": "video/webm",
+          "width": 100,
+          "height": 100,
+          "duration": 2.917,
+          "emoji": [
+            "🤬"
+          ],
+          "thumb": "BasicEmoji/face-with-symbols-on-mouth.thumb.webp",
+          "thumb_sha256": "5db03302228ef10943672e0359eb18508ca99c9dc834f9fa3dd0d6590e529b48",
+          "date": "2026-12-20T00:00:00Z"
+        },
+        {
+          "document_id": 1566956122088124698,
+          "access_hash": -3974320181360210171,
+          "name": "Exploding head",
+          "file": "BasicEmoji/exploding-head.webm",
+          "sha256": "113018b906c10d0d4cdfdaaff61f7b3999e7f5da3cacc7c0225a3532e671b439",
+          "size": 60475,
+          "mime": "video/webm",
+          "width": 100,
+          "height": 100,
+          "duration": 2.917,
+          "emoji": [
+            "🤯"
+          ],
+          "thumb": "BasicEmoji/exploding-head.thumb.webp",
+          "thumb_sha256": "3c96c39f4d54858c7a7799920dbfd2ca2c6984e11ffe9120afe8eb23d52b824b",
+          "date": "2026-12-20T00:00:00Z"
+        },
+        {
+          "document_id": 4010674016160766809,
+          "access_hash": 1298215716831608097,
+          "name": "Face screaming in fear",
+          "file": "BasicEmoji/face-screaming-in-fear.webm",
+          "sha256": "fd682371151f65570af7ec3e0b01ab8301bcdb4c12456759d692f278f95bedd1",
+          "size": 42708,
+          "mime": "video/webm",
+          "width": 100,
+          "height": 100,
+          "duration": 2.333,
+          "emoji": [
+            "😱"
+          ],
+          "thumb": "BasicEmoji/face-screaming-in-fear.thumb.webp",
+          "thumb_sha256": "8357656674dceddc6dfe2ab693e61f3afda2ee096f856778b3688e34cd7fdcc4",
+          "date": "2026-12-20T00:00:00Z"
+        },
+        {
+          "document_id": 3718301712034510388,
+          "access_hash": 6196536458622860796,
+          "name": "Astonished face",
+          "file": "BasicEmoji/astonished-face.webm",
+          "sha256": "835418691ffdd551f0b10a26bcf09693bfea35241fa5ff0410a34fb1d16c536f",
+          "size": 27632,
+          "mime": "video/webm",
+          "width": 100,
+          "height": 100,
+          "duration": 2.917,
+          "emoji": [
+            "😲"
+          ],
+          "thumb": "BasicEmoji/astonished-face.thumb.webp",
+          "thumb_sha256": "615ff0811db1a4841be1b6c9190e7e3f32a874bb0f7e4a81460deb8335748506",
+          "date": "2026-12-20T00:00:00Z"
+        },
+        {
+          "document_id": 1910566838919804443,
+          "access_hash": 6116314198146080738,
+          "name": "Flushed face",
+          "file": "BasicEmoji/flushed-face.webm",
+          "sha256": "615e4b4c1d8c01d81f48373a087363f28ee698f7b1fcbf27659492652bf955e6",
+          "size": 34987,
+          "mime": "video/webm",
+          "width": 100,
+          "height": 100,
+          "duration": 2.917,
+          "emoji": [
+            "😳"
+          ],
+          "thumb": "BasicEmoji/flushed-face.thumb.webp",
+          "thumb_sha256": "f0aa61330546a43025e5365233d076c743fc40bfc9129d4850fdec57bb76bc8f",
+          "date": "2026-12-20T00:00:00Z"
+        },
+        {
+          "document_id": 1173012818573927933,
+          "access_hash": 6318839206023913811,
+          "name": "Sleeping face",
+          "file": "BasicEmoji/sleeping-face.webm",
+          "sha256": "78e35a7267d393216f6002fd4b4adc5a321b997733c3cdb89f8c1d2cb72c8719",
+          "size": 40501,
+          "mime": "video/webm",
+          "width": 100,
+          "height": 100,
+          "duration": 2.917,
+          "emoji": [
+            "😴"
+          ],
+          "thumb": "BasicEmoji/sleeping-face.thumb.webp",
+          "thumb_sha256": "6cb08bd186f68df1377f8a5f2bd3e114d2c9eccdf4288a55e092bca1eb46ceaa",
+          "date": "2026-12-20T00:00:00Z"
+        },
+        {
+          "document_id": 1403563827414597249,
+          "access_hash": -6972997223226495774,
+          "name": "Melting face",
+          "file": "BasicEmoji/melting-face.webm",
+          "sha256": "f1d8bc8b8b17899e166704ce8572ec0b498c39d6bd5fa5e13991dd21690a5c60",
+          "size": 51254,
+          "mime": "video/webm",
+          "width": 100,
+          "height": 100,
+          "duration": 2.917,
+          "emoji": [
+            "🫠"
+          ],
+          "thumb": "BasicEmoji/melting-face.thumb.webp",
+          "thumb_sha256": "89e9077e7548b806a95dd913114a54dbb858b2bdda5e65d74397a8b39f1c16cb",
+          "date": "2026-12-20T00:00:00Z"
+        },
+        {
+          "document_id": 4375863639512810894,
+          "access_hash": 5707857256686207787,
+          "name": "Upside-down face",
+          "file": "BasicEmoji/upside-down-face.webm",
+          "sha256": "c7855ce8bc4ddb9d719f48a62daa5035ab3ccbb40ad62f87a18cd19dae31cade",
+          "size": 39401,
+          "mime": "video/webm",
+          "width": 100,
+          "height": 100,
+          "duration": 2.917,
+          "emoji": [
+            "🙃"
+          ],
+          "thumb": "BasicEmoji/upside-down-face.thumb.webp",
+          "thumb_sha256": "d3d176c10c7631ea8bc35375997b4c2f71af3812846851eedd2590625747972b",
+          "date": "2026-12-20T00:00:00Z"
+        },
+        {
+          "document_id": 3827104330949329381,
+          "access_hash": -8110586342214287680,
+          "name": "Zany face",
+          "file": "BasicEmoji/zany-face.webm",
+          "sha256": "9fc5ae93803cfdaef9af9463cc691a8ec4ce020d22960f31034c8e665eeff70e",
+          "size": 39354,
+          "mime": "video/webm",
+          "width": 100,
+          "height": 100,
+          "duration": 2.917,
+          "emoji": [
+            "🤪"
+          ],
+          "thumb": "BasicEmoji/zany-face.thumb.webp",
+          "thumb_sha256": "03984b4e1b66861bc247cca242939fb1a8d7f612f1d278328ab135774edf61b1",
+          "date": "2026-12-20T00:00:00Z"
+        },
+        {
+          "document_id": 3802054028629390509,
+          "access_hash": 6897274829297675217,
+          "name": "Shushing face",
+          "file": "BasicEmoji/shushing-face.webm",
+          "sha256": "fdea2ac6fcc7b8ce917e04a515876b2af0a8190fe03baf2a27e77ca7838c1e11",
+          "size": 43455,
+          "mime": "video/webm",
+          "width": 100,
+          "height": 100,
+          "duration": 2.917,
+          "emoji": [
+            "🤫"
+          ],
+          "thumb": "BasicEmoji/shushing-face.thumb.webp",
+          "thumb_sha256": "225a90017906d5c8868214897d20b8afddce124e51dec59aeba6513de77ccfd7",
+          "date": "2026-12-20T00:00:00Z"
+        },
+        {
+          "document_id": 1281408248827094534,
+          "access_hash": 1741620983483937265,
+          "name": "Hugging face",
+          "file": "BasicEmoji/hugging-face.webm",
+          "sha256": "9f1cf98067048413ccddabfc71ed7d08f23f6481377047c88090f6b207582216",
+          "size": 45225,
+          "mime": "video/webm",
+          "width": 100,
+          "height": 100,
+          "duration": 2.917,
+          "emoji": [
+            "🤗"
+          ],
+          "thumb": "BasicEmoji/hugging-face.thumb.webp",
+          "thumb_sha256": "0e032205c902a7befe01c39c264e298a6f550e25d9205b887171a9423be7fc83",
+          "date": "2026-12-20T00:00:00Z"
+        },
+        {
+          "document_id": 2250225995513575378,
+          "access_hash": -4601615096285876456,
+          "name": "Nerd face",
+          "file": "BasicEmoji/nerd-face.webm",
+          "sha256": "fde9cb33d270890f00fe0bd7c2c9875ebcf2051cf2ad7b760888e6f55d619b83",
+          "size": 22847,
+          "mime": "video/webm",
+          "width": 100,
+          "height": 100,
+          "duration": 2.917,
+          "emoji": [
+            "🤓"
+          ],
+          "thumb": "BasicEmoji/nerd-face.thumb.webp",
+          "thumb_sha256": "01146cb884737f74d0e4d721ffcf623483ca56f6143d0b25020fc1f5d012cccd",
+          "date": "2026-12-20T00:00:00Z"
+        },
+        {
+          "document_id": 1622848367991595510,
+          "access_hash": -7770573226841461329,
+          "name": "Skull",
+          "file": "BasicEmoji/skull.webm",
+          "sha256": "208bb989c1caa24812cfc356e983c7b8ee2438c4700f2b857b2c0da34543df52",
+          "size": 41946,
+          "mime": "video/webm",
+          "width": 100,
+          "height": 100,
+          "duration": 2.917,
+          "emoji": [
+            "💀"
+          ],
+          "thumb": "BasicEmoji/skull.thumb.webp",
+          "thumb_sha256": "2a09bbd828c873cdbb9a8b0e6cc077044ea7208e593d3c5b06f87d912b657717",
+          "date": "2026-12-20T00:00:00Z"
+        },
+        {
+          "document_id": 3965726396676935113,
+          "access_hash": -6942922968346297109,
+          "name": "Clown face",
+          "file": "BasicEmoji/clown-face.webm",
+          "sha256": "de1dea780eaa83133240d63a9cf7a7fe6d8a856b5f0fb56b9c6196666edd7aef",
+          "size": 59088,
+          "mime": "video/webm",
+          "width": 100,
+          "height": 100,
+          "duration": 2.792,
+          "emoji": [
+            "🤡"
+          ],
+          "thumb": "BasicEmoji/clown-face.thumb.webp",
+          "thumb_sha256": "1e156a40275ba5291494b2ae79f8fbc1205c193492afc4809dc2f7ff66d1baf6",
+          "date": "2026-12-20T00:00:00Z"
+        },
+        {
+          "document_id": 3790849107040238871,
+          "access_hash": -6025881883990018089,
+          "name": "Pile of poo",
+          "file": "BasicEmoji/pile-of-poo.webm",
+          "sha256": "06c05c580b9e1c27210affc73a450d815056aec20f3a26e4a9ae6ac02221a924",
+          "size": 32442,
+          "mime": "video/webm",
+          "width": 100,
+          "height": 100,
+          "duration": 2.917,
+          "emoji": [
+            "💩"
+          ],
+          "thumb": "BasicEmoji/pile-of-poo.thumb.webp",
+          "thumb_sha256": "5b9c809943ed4d671b4239a1976824c022ee1b41d634544ee3a121744025e91f",
+          "date": "2026-12-20T00:00:00Z"
+        },
+        {
+          "document_id": 1511201845278412147,
+          "access_hash": 3905096601542735207,
+          "name": "Ghost",
+          "file": "BasicEmoji/ghost.webm",
+          "sha256": "44e2703b97dd3d38d59badd7765a49e8376036ac5994a123a645f9cece0454c9",
+          "size": 52945,
+          "mime": "video/webm",
+          "width": 100,
+          "height": 100,
+          "duration": 2.917,
+          "emoji": [
+            "👻"
+          ],
+          "thumb": "BasicEmoji/ghost.thumb.webp",
+          "thumb_sha256": "ea73f2d0509637913716ab214a4fb0854773ad3bc0af6868f2dd7685790ff94d",
+          "date": "2026-12-20T00:00:00Z"
+        },
+        {
+          "document_id": 2184815291676433059,
+          "access_hash": -9141389004890889430,
+          "name": "Thumbs up",
+          "file": "BasicEmoji/thumbs-up.webm",
+          "sha256": "26b54f8bd81ea9e2518eba1725647409bb872df4d6132fcfda96734fdbc0fbc5",
+          "size": 34033,
+          "mime": "video/webm",
+          "width": 100,
+          "height": 100,
+          "duration": 2.125,
+          "emoji": [
+            "👍"
+          ],
+          "thumb": "BasicEmoji/thumbs-up.thumb.webp",
+          "thumb_sha256": "0aaef1efef05ba73aff41a3c88e78033a511a4cf69e72bddf35dd4722ce51bc5",
+          "date": "2026-12-20T00:00:00Z"
+        },
+        {
+          "document_id": 4299840267464612014,
+          "access_hash": -135342000351058536,
+          "name": "Thumbs down",
+          "file": "BasicEmoji/thumbs-down.webm",
+          "sha256": "52a810374705efe88622c2fd56768050513be6fc3f3c9f604f0bfc9b8dd35b00",
+          "size": 41134,
+          "mime": "video/webm",
+          "width": 100,
+          "height": 100,
+          "duration": 2.542,
+          "emoji": [
+            "👎"
+          ],
+          "thumb": "BasicEmoji/thumbs-down.thumb.webp",
+          "thumb_sha256": "ece20a62c1cde451af1ade515f4ea3a5207e5e35da43bd61ce2c4c2816bd0712",
+          "date": "2026-12-20T00:00:00Z"
+        },
+        {
+          "document_id": 2223468306855540706,
+          "access_hash": -8396258797962459385,
+          "name": "Ok hand",
+          "file": "BasicEmoji/ok-hand.webm",
+          "sha256": "0720da0367dcabba3bb0cb576ea916c2d1806eeeb6905f63b0be7bb213e53cda",
+          "size": 55518,
+          "mime": "video/webm",
+          "width": 100,
+          "height": 100,
+          "duration": 2.917,
+          "emoji": [
+            "👌"
+          ],
+          "thumb": "BasicEmoji/ok-hand.thumb.webp",
+          "thumb_sha256": "619979086e2a8053758ce634c325a6ac7b39f557ab0844a8b17106030b84b195",
+          "date": "2026-12-20T00:00:00Z"
+        },
+        {
+          "document_id": 1455964687159814985,
+          "access_hash": 3764689073438987953,
+          "name": "Clapping hands",
+          "file": "BasicEmoji/clapping-hands.webm",
+          "sha256": "d0c49db1b91b62e5fb27506bd221bb7c12a9c6ea2305c017e22a1dd0dd1bbccf",
+          "size": 32219,
+          "mime": "video/webm",
+          "width": 100,
+          "height": 100,
+          "duration": 1.167,
+          "emoji": [
+            "👏"
+          ],
+          "thumb": "BasicEmoji/clapping-hands.thumb.webp",
+          "thumb_sha256": "2bb9d66774a36df6141a7a26d9a9cde9aa66293cb6ffb3fc8a004ba44ea88f4a",
+          "date": "2026-12-20T00:00:00Z"
+        },
+        {
+          "document_id": 1635702010264049089,
+          "access_hash": 3291033810059654128,
+          "name": "Folded hands",
+          "file": "BasicEmoji/folded-hands.webm",
+          "sha256": "0a592709a801589f1d67e918cfe66db43c98cd18da4cc97fb735b726730ce254",
+          "size": 52378,
+          "mime": "video/webm",
+          "width": 100,
+          "height": 100,
+          "duration": 2.917,
+          "emoji": [
+            "🙏"
+          ],
+          "thumb": "BasicEmoji/folded-hands.thumb.webp",
+          "thumb_sha256": "486b68523e89e141f5a8ac7be0d742ea9d0257a4e3250c062f832e57a235bd5b",
+          "date": "2026-12-20T00:00:00Z"
+        },
+        {
+          "document_id": 3677013826706489715,
+          "access_hash": -8825718890935537153,
+          "name": "Waving hand",
+          "file": "BasicEmoji/waving-hand.webm",
+          "sha256": "01ff64e250535f0c172f20f0bb1a94a9733ca9f6f5e7e00c5bf21903edb56bd5",
+          "size": 58449,
+          "mime": "video/webm",
+          "width": 100,
+          "height": 100,
+          "duration": 2.042,
+          "emoji": [
+            "👋"
+          ],
+          "thumb": "BasicEmoji/waving-hand.thumb.webp",
+          "thumb_sha256": "9a10b839978188446bf4c9ba1ae843e061c6db47ffaff91a083fbea26d904a10",
+          "date": "2026-12-20T00:00:00Z"
+        },
+        {
+          "document_id": 1512085626578974249,
+          "access_hash": -2069864316863526602,
+          "name": "Raising hands",
+          "file": "BasicEmoji/raising-hands.webm",
+          "sha256": "d632dc9026f93e74dd3e97fce6c9caff49cb13961b36257392235efc29cf581e",
+          "size": 46153,
+          "mime": "video/webm",
+          "width": 100,
+          "height": 100,
+          "duration": 1.833,
+          "emoji": [
+            "🙌"
+          ],
+          "thumb": "BasicEmoji/raising-hands.thumb.webp",
+          "thumb_sha256": "98fde70932fdbfefd4655cc6c19311373dd84851c1ae71d62f7e7ffa6350f264",
+          "date": "2026-12-20T00:00:00Z"
+        },
+        {
+          "document_id": 3628516025217887915,
+          "access_hash": 8921887000497911099,
+          "name": "Flexed biceps",
+          "file": "BasicEmoji/flexed-biceps.webm",
+          "sha256": "3a21d1b72689ddcbd87ebbaeeaa9f576ff4930169895c8e8bfbff48c92a5a326",
+          "size": 55238,
+          "mime": "video/webm",
+          "width": 100,
+          "height": 100,
+          "duration": 2.917,
+          "emoji": [
+            "💪"
+          ],
+          "thumb": "BasicEmoji/flexed-biceps.thumb.webp",
+          "thumb_sha256": "e624c704597be56f6b6d230acd670ca1857953a25aec13589d6f5560bde77805",
+          "date": "2026-12-20T00:00:00Z"
+        },
+        {
+          "document_id": 1264218328097507206,
+          "access_hash": -4408412624450871090,
+          "name": "Victory hand",
+          "file": "BasicEmoji/victory-hand.webm",
+          "sha256": "5aaaee8348a7f3ced305a75580ffb114f9ce94016b3111a11f453d8dc987b72b",
+          "size": 33611,
+          "mime": "video/webm",
+          "width": 100,
+          "height": 100,
+          "duration": 1.542,
+          "emoji": [
+            "✌️"
+          ],
+          "thumb": "BasicEmoji/victory-hand.thumb.webp",
+          "thumb_sha256": "07df772c412f51a427e1b4cbcc0f1c3834146ced4d64f0ccec7dbf414685014e",
+          "date": "2026-12-20T00:00:00Z"
+        },
+        {
+          "document_id": 3951759905583932004,
+          "access_hash": 4861743427426280712,
+          "name": "Handshake",
+          "file": "BasicEmoji/handshake.webm",
+          "sha256": "fea72ca1915301d90af77003a033a55e1d300136d213cefb13dd253331787dc4",
+          "size": 52645,
+          "mime": "video/webm",
+          "width": 100,
+          "height": 100,
+          "duration": 2.708,
+          "emoji": [
+            "🤝"
+          ],
+          "thumb": "BasicEmoji/handshake.thumb.webp",
+          "thumb_sha256": "94afec068f6e10249b281a4d3313be3221686f99d8bd79a06dc03ddd5fcf45d4",
+          "date": "2026-12-20T00:00:00Z"
+        },
+        {
+          "document_id": 2110847792802378384,
+          "access_hash": 2210785751477262282,
+          "name": "Crossed fingers",
+          "file": "BasicEmoji/crossed-fingers.webm",
+          "sha256": "1d7351391f131c900439a3ac81d1cbf808fdba095a06079f00bf6de5a9ad620d",
+          "size": 48405,
+          "mime": "video/webm",
+          "width": 100,
+          "height": 100,
+          "duration": 2.667,
+          "emoji": [
+            "🤞"
+          ],
+          "thumb": "BasicEmoji/crossed-fingers.thumb.webp",
+          "thumb_sha256": "9ac4be0d13b8b7d364103d8407a238bc4c12d9893d7ef0501dc5270f45eb8011",
+          "date": "2026-12-20T00:00:00Z"
+        },
+        {
+          "document_id": 1617932878764839961,
+          "access_hash": -3069920845168455662,
+          "name": "Heart hands",
+          "file": "BasicEmoji/heart-hands.webm",
+          "sha256": "4cb9b8cfb27bad5249332ea8744db14213ab0f4e4796688049e254a5d7b45933",
+          "size": 55011,
+          "mime": "video/webm",
+          "width": 100,
+          "height": 100,
+          "duration": 2.917,
+          "emoji": [
+            "🫶"
+          ],
+          "thumb": "BasicEmoji/heart-hands.thumb.webp",
+          "thumb_sha256": "45e70428e540052803b192d76571ecddee72237635c69ddbf365da809e18848d",
+          "date": "2026-12-20T00:00:00Z"
+        },
+        {
+          "document_id": 3706554748052339844,
+          "access_hash": 8480667936387779164,
+          "name": "Red heart",
+          "file": "BasicEmoji/red-heart.webm",
+          "sha256": "c640bac023c4e2241a33cd197de9598c86c0e3d6925ba9ec1350ada30eaecdcb",
+          "size": 44037,
+          "mime": "video/webm",
+          "width": 100,
+          "height": 100,
+          "duration": 2.917,
+          "emoji": [
+            "❤️"
+          ],
+          "thumb": "BasicEmoji/red-heart.thumb.webp",
+          "thumb_sha256": "82c73e60008ee543402df143b98bc34e728b79b6ead02f0721ccd99adfe5ede5",
+          "date": "2026-12-20T00:00:00Z"
+        },
+        {
+          "document_id": 4468662823742161803,
+          "access_hash": 2132530062164614993,
+          "name": "Broken heart",
+          "file": "BasicEmoji/broken-heart.webm",
+          "sha256": "5107f5efc8148e8bbdcd51ae9272dd641bc57d982d66545dd3942922be08530d",
+          "size": 17977,
+          "mime": "video/webm",
+          "width": 100,
+          "height": 100,
+          "duration": 2.917,
+          "emoji": [
+            "💔"
+          ],
+          "thumb": "BasicEmoji/broken-heart.thumb.webp",
+          "thumb_sha256": "7525fa5ab6d58b9af908b74070a21e61c3de6eba26060ca2a3a8b42a97812a07",
+          "date": "2026-12-20T00:00:00Z"
+        },
+        {
+          "document_id": 3638842866743476160,
+          "access_hash": 4704615024238530721,
+          "name": "Sparkling heart",
+          "file": "BasicEmoji/sparkling-heart.webm",
+          "sha256": "7cea05cf5df037bd8314d8a9b1dc985f399452a1c0fd6adb2c5f8c1013a60c9b",
+          "size": 24631,
+          "mime": "video/webm",
+          "width": 100,
+          "height": 100,
+          "duration": 1.667,
+          "emoji": [
+            "💖"
+          ],
+          "thumb": "BasicEmoji/sparkling-heart.thumb.webp",
+          "thumb_sha256": "1deaa88e423879eeb1857d191e3b51a35f2f9de10d4c0b97da2c0c88115e6784",
+          "date": "2026-12-20T00:00:00Z"
+        },
+        {
+          "document_id": 1610159314234582314,
+          "access_hash": 3665038926679255641,
+          "name": "Heart on fire",
+          "file": "BasicEmoji/heart-on-fire.webm",
+          "sha256": "6946fbcb03003aeaad77c30c2ab5dcce6ad34665a1c68a00878845c42cbaf8ba",
+          "size": 53997,
+          "mime": "video/webm",
+          "width": 100,
+          "height": 100,
+          "duration": 2.917,
+          "emoji": [
+            "❤️‍🔥"
+          ],
+          "thumb": "BasicEmoji/heart-on-fire.thumb.webp",
+          "thumb_sha256": "a6f3a1ce8e127e60f4f60290b5e022e4399faa577b49bbf9a17d6811b8962334",
+          "date": "2026-12-20T00:00:00Z"
+        },
+        {
+          "document_id": 4120356167232308030,
+          "access_hash": -4060989592851751662,
+          "name": "Fire",
+          "file": "BasicEmoji/fire.webm",
+          "sha256": "969da538828f2f8b399ce700bd0af2ffe86514f2e98fb7fe83f849b4fb2234cb",
+          "size": 28428,
+          "mime": "video/webm",
+          "width": 100,
+          "height": 100,
+          "duration": 2.0,
+          "emoji": [
+            "🔥"
+          ],
+          "thumb": "BasicEmoji/fire.thumb.webp",
+          "thumb_sha256": "53efa45324b1a204e5448b357b683f94de9352ee39b651e619dcd4a4f27615ff",
+          "date": "2026-12-20T00:00:00Z"
+        },
+        {
+          "document_id": 1289261565594438564,
+          "access_hash": -8085866413926846657,
+          "name": "Hundred points",
+          "file": "BasicEmoji/hundred-points.webm",
+          "sha256": "4751b19c5f3261a0f6ef7330f91a78c47c40af58831b611d32ab9c767a90b727",
+          "size": 63814,
+          "mime": "video/webm",
+          "width": 100,
+          "height": 100,
+          "duration": 2.0,
+          "emoji": [
+            "💯"
+          ],
+          "thumb": "BasicEmoji/hundred-points.thumb.webp",
+          "thumb_sha256": "901936c943b17b3f35c54247bf77fad08019d1e1f62c8cc38b27f26ddca3e956",
+          "date": "2026-12-20T00:00:00Z"
+        },
+        {
+          "document_id": 4556230557940481642,
+          "access_hash": 3693355671618374474,
+          "name": "Check mark button",
+          "file": "BasicEmoji/check-mark-button.webm",
+          "sha256": "43c29b617e85a769f74d5ec869d76c7696830044f5d26ce982cab81e0dae30b8",
+          "size": 28253,
+          "mime": "video/webm",
+          "width": 100,
+          "height": 100,
+          "duration": 2.0,
+          "emoji": [
+            "✅"
+          ],
+          "thumb": "BasicEmoji/check-mark-button.thumb.webp",
+          "thumb_sha256": "6a3b18a3f9fd0220074577e68661301bda52eda8f177cf503dd953aed07a4d70",
+          "date": "2026-12-20T00:00:00Z"
+        },
+        {
+          "document_id": 4023690844192248367,
+          "access_hash": -1350130409608978845,
+          "name": "Cross mark",
+          "file": "BasicEmoji/cross-mark.webm",
+          "sha256": "4d0f78f1086054e1c0c304e645a61ad971186b44a59ba5e3c462e27a8c735988",
+          "size": 42283,
+          "mime": "video/webm",
+          "width": 100,
+          "height": 100,
+          "duration": 2.0,
+          "emoji": [
+            "❌"
+          ],
+          "thumb": "BasicEmoji/cross-mark.thumb.webp",
+          "thumb_sha256": "4cb063a4cfea93df2d39811d2c2c324f62ea8fff42a85f15ade34af02aa17d83",
+          "date": "2026-12-20T00:00:00Z"
+        },
+        {
+          "document_id": 3958695652798525543,
+          "access_hash": -3824669267558069962,
+          "name": "Party popper",
+          "file": "BasicEmoji/party-popper.webm",
+          "sha256": "1726456d1c915bd0b85b281396ea2f8bd85750d0d71bac6245f63cede3828c9a",
+          "size": 59964,
+          "mime": "video/webm",
+          "width": 100,
+          "height": 100,
+          "duration": 2.542,
+          "emoji": [
+            "🎉"
+          ],
+          "thumb": "BasicEmoji/party-popper.thumb.webp",
+          "thumb_sha256": "959d1234fba6bc4b087ecae66d8c3be6a2dcace45eef6c1bad5a3787796c2367",
+          "date": "2026-12-20T00:00:00Z"
+        },
+        {
+          "document_id": 3729182797524466136,
+          "access_hash": 7605383882811856253,
+          "name": "Eyes",
+          "file": "BasicEmoji/eyes.webm",
+          "sha256": "5321201c895309f6154f643ff70c03124541afcc5697ade0220a3ae82681726f",
+          "size": 15165,
+          "mime": "video/webm",
+          "width": 100,
+          "height": 100,
+          "duration": 2.042,
+          "emoji": [
+            "👀"
+          ],
+          "thumb": "BasicEmoji/eyes.thumb.webp",
+          "thumb_sha256": "1d4e2215df910eef96a674aca08758593d7d94177e8a158b0d342465a509660d",
+          "date": "2026-12-20T00:00:00Z"
+        },
+        {
+          "document_id": 3527956583743323922,
+          "access_hash": 3243547877359757108,
+          "name": "Rocket",
+          "file": "BasicEmoji/rocket.webm",
+          "sha256": "37e0089dcbe4fff0368793e52ca423749f39c26a7d7beed545ea2fe9f9876036",
+          "size": 59905,
+          "mime": "video/webm",
+          "width": 100,
+          "height": 100,
+          "duration": 2.917,
+          "emoji": [
+            "🚀"
+          ],
+          "thumb": "BasicEmoji/rocket.thumb.webp",
+          "thumb_sha256": "70692dbc857720ee3d8746b3333d58daee9f807d12e0896e3a63d61ff281f267",
+          "date": "2026-12-20T00:00:00Z"
+        },
+        {
+          "document_id": 4226021334032809925,
+          "access_hash": -6650621591135603300,
+          "name": "Star",
+          "file": "BasicEmoji/star.webm",
+          "sha256": "01c8797a23541c8cf75e30e7edceaf92e078fae5bf10efdbd1af5464408de430",
+          "size": 55241,
+          "mime": "video/webm",
+          "width": 100,
+          "height": 100,
+          "duration": 2.917,
+          "emoji": [
+            "⭐"
+          ],
+          "thumb": "BasicEmoji/star.thumb.webp",
+          "thumb_sha256": "541e12e18b09e4649124230b11f99079668c848505a0761083f7a56b6a96f3f7",
+          "date": "2026-12-20T00:00:00Z"
+        },
+        {
+          "document_id": 4484425445672394114,
+          "access_hash": 3967909879475226721,
+          "name": "Glowing star",
+          "file": "BasicEmoji/glowing-star.webm",
+          "sha256": "ffd00053266159281f2796187ce92651079eb6c08e9bd61412a9030f187d256e",
+          "size": 62568,
+          "mime": "video/webm",
+          "width": 100,
+          "height": 100,
+          "duration": 2.917,
+          "emoji": [
+            "🌟"
+          ],
+          "thumb": "BasicEmoji/glowing-star.thumb.webp",
+          "thumb_sha256": "7e27bb1834b260b3c255693590af8a0a7d15f1cdb5d826b976cc92a70845995a",
+          "date": "2026-12-20T00:00:00Z"
+        },
+        {
+          "document_id": 1633912035342805176,
+          "access_hash": -4634871055846256016,
+          "name": "Sparkles",
+          "file": "BasicEmoji/sparkles.webm",
+          "sha256": "c4c501606d8431aa9bac5c1dddfef21ba032eba0ae1aec31359043eef6a2684d",
+          "size": 53794,
+          "mime": "video/webm",
+          "width": 100,
+          "height": 100,
+          "duration": 2.0,
+          "emoji": [
+            "✨"
+          ],
+          "thumb": "BasicEmoji/sparkles.thumb.webp",
+          "thumb_sha256": "5e65091de71cc8ba12025270a92f138806c28647d2de33795f901238fd01d080",
+          "date": "2026-12-20T00:00:00Z"
+        },
+        {
+          "document_id": 4552174218166251215,
+          "access_hash": -9196741137625059884,
+          "name": "Zzz",
+          "file": "BasicEmoji/zzz.webm",
+          "sha256": "39dacd578413f97b9860ef520a8e2f31d1b653af100f7e30bd79d90eaa5f9b5c",
+          "size": 58622,
+          "mime": "video/webm",
+          "width": 100,
+          "height": 100,
+          "duration": 2.917,
+          "emoji": [
+            "💤"
+          ],
+          "thumb": "BasicEmoji/zzz.thumb.webp",
+          "thumb_sha256": "686fdaff1e5e26281d4c11f7171e92b4438bb076b9ad19658968c9cf6993646a",
+          "date": "2026-12-20T00:00:00Z"
+        },
+        {
+          "document_id": 3527212419702116793,
+          "access_hash": 2098970383915117677,
+          "name": "Hot beverage",
+          "file": "BasicEmoji/hot-beverage.webm",
+          "sha256": "1fd952a1bc5565150484e83ab512d8d0d7f5f76be6911a06970a9ba56b290be1",
+          "size": 51251,
+          "mime": "video/webm",
+          "width": 100,
+          "height": 100,
+          "duration": 2.917,
+          "emoji": [
+            "☕"
+          ],
+          "thumb": "BasicEmoji/hot-beverage.thumb.webp",
+          "thumb_sha256": "949d17e76e4dd77177ae475bd8501b2bfdf28a52aa85bc30afe56b3e88c28a60",
+          "date": "2026-12-20T00:00:00Z"
+        },
+        {
+          "document_id": 1257865871277458590,
+          "access_hash": 6611017265583301779,
+          "name": "Birthday cake",
+          "file": "BasicEmoji/birthday-cake.webm",
+          "sha256": "e1d93fe948ad8e9eaa00cc3cbabd534b2b66e3210288ab6c3f1aa4e305f140a3",
+          "size": 40504,
+          "mime": "video/webm",
+          "width": 100,
+          "height": 100,
+          "duration": 2.917,
+          "emoji": [
+            "🎂"
+          ],
+          "thumb": "BasicEmoji/birthday-cake.thumb.webp",
+          "thumb_sha256": "765cf6a1485bf8ff4bd731721b089672ea1b612e6600d20b54ead70757c1bdc4",
+          "date": "2026-12-20T00:00:00Z"
+        }
+      ]
+    }
+  ]
+}
