@@ -75,3 +75,6 @@ video emoji; three of them (check mark, cross mark, sparkles) come from the
 static 3D images with a generated pulse. See [LICENSE](LICENSE) and
 [ATTRIBUTION.md](ATTRIBUTION.md); every pack zip carries the MIT notice. Not
 affiliated with or endorsed by Microsoft.
+
+The code in `tools/` (pack checker and builders) is licensed under the
+Apache License 2.0, see [tools/LICENSE](tools/LICENSE).
